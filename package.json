@@ -1,0 +1,12 @@
+{
+  "name": "mind-map-vue2-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Root shortcuts that delegate to the Vue application in web/",
+  "scripts": {
+    "ai:serve": "npm --prefix web run ai:serve",
+    "serve": "npm --prefix web run serve",
+    "rag:test": "npm --prefix web run rag:test",
+    "rag:eval": "npm --prefix web run rag:eval"
+  }
+}
