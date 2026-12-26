@@ -7,6 +7,8 @@
     "build": "vue-cli-service build && node ../copy.js",
     "lint": "vue-cli-service lint",
     "ai:serve": "node ./scripts/ai.js",
+    "rag:test": "node ./scripts/rag-selftest.js",
+    "rag:eval": "node ./scripts/rag-eval.js",
     "buildLibrary": "node ./scripts/updateVersion.js && vue-cli-service build --mode library --target lib --name simpleMindMap ../simple-mind-map/full.js --dest ../simple-mind-map/dist && esbuild ../simple-mind-map/full.js --bundle --external:buffer --format=esm --outfile=../simple-mind-map/dist/simpleMindMap.esm.js && esbuild ../simple-mind-map/full.js --bundle --minify --external:buffer --format=esm --outfile=../simple-mind-map/dist/simpleMindMap.esm.min.js",
     "createNodeImageList": "node ./scripts/createNodeImageList.js",
     "electron:build": "vue-cli-service electron:build",
